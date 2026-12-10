@@ -35,11 +35,32 @@
 
 ### 📜 Verified Industry Credentials
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft_Certified-Azure_Fundamentals_(AZ--900)-0089D6?style=flat-square&logo=microsoftazure&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/Aviatrix_Certified-Multicloud_Network_Associate_(ACE)-EC1C24?style=flat-square&logo=cloud&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/Cisco_Networking_Academy-CyberOps_Associate-1BA0D7?style=flat-square&logo=cisco&logoColor=white" height="28"/>
-  <img src="https://img.shields.io/badge/Cisco-Junior_Cybersecurity_Analyst-005571?style=flat-square&logo=cisco&logoColor=white" height="28"/>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="25%">
+        <img src="https://images.credly.com/images/be8fcaeb-c769-4858-b567-ffaaa73ce8cf/linkedin_thumb_image.png" width="115px" alt="Microsoft Azure Fundamentals"/>
+        <br/><b>Microsoft Azure</b>
+        <br/><sub>Fundamentals (AZ-900)</sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="https://images.credly.com/images/e3c001fd-161d-433a-a7a4-049556d6112d/blob" width="115px" alt="Aviatrix ACE"/>
+        <br/><b>Aviatrix ACE</b>
+        <br/><sub>Multicloud Network Associate</sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="https://images.credly.com/images/c67acceb-93ef-4017-8d5b-4776cbc37723/blob" width="115px" alt="Cisco CyberOps Associate"/>
+        <br/><b>Cisco CyberOps</b>
+        <br/><sub>Associate (Security Ops)</sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="https://images.credly.com/images/441578ec-c0f3-46cc-95fc-86b27e90cf4f/linkedin_thumb_image.png" width="115px" alt="Cisco Junior Cybersecurity Analyst"/>
+        <br/><b>Cisco NetAcad</b>
+        <br/><sub>Junior Cyber Analyst</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 </p>
 
 ---
