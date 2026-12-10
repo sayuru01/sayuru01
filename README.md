@@ -49,9 +49,9 @@
         <br/><sub>Multicloud Network Associate</sub>
       </td>
       <td align="center" width="25%">
-        <img src="https://images.credly.com/images/c67acceb-93ef-4017-8d5b-4776cbc37723/blob" width="115px" alt="Cisco CyberOps Associate"/>
-        <br/><b>Cisco CyberOps</b>
-        <br/><sub>Associate (Security Ops)</sub>
+        <img src="https://images.credly.com/images/53f37f83-04a1-4935-9b1e-21a99cc6e1b2/twitter_thumb_201604_CyberOpsAssoc.png" width="115px" alt="Cisco Networking Academy CyberOps Associate"/>
+        <br/><b>Cisco NetAcad</b>
+        <br/><sub>CyberOps Associate</sub>
       </td>
       <td align="center" width="25%">
         <img src="https://images.credly.com/images/441578ec-c0f3-46cc-95fc-86b27e90cf4f/linkedin_thumb_image.png" width="115px" alt="Cisco Junior Cybersecurity Analyst"/>
